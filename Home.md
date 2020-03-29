@@ -6,7 +6,7 @@
 ### Grocery Stores
 
 * Food Cellar
-* 
+* Urban Market
 
 ### Liquor Stores
 
