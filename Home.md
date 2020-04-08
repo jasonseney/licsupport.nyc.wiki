@@ -4,3 +4,4 @@
 * Bricktown Bagels
 * Bluestreak
 * Hunters Point Wine & Spirits
+* Clever Blend
